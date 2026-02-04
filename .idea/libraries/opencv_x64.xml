@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="opencv-x64">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/Tello-SDK/opencv-x64" />
+    </CLASSES>
+    <JAVADOC />
+    <NATIVE>
+      <root url="file://$PROJECT_DIR$/Tello-SDK/opencv-x64" />
+    </NATIVE>
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/Tello-SDK/opencv-x64" />
+    </SOURCES>
+    <jarDirectory url="file://$PROJECT_DIR$/Tello-SDK/opencv-x64" recursive="false" />
+    <jarDirectory url="file://$PROJECT_DIR$/Tello-SDK/opencv-x64" recursive="false" type="SOURCES" />
+  </library>
+</component>

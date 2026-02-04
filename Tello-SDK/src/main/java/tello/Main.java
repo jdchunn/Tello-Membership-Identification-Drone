@@ -1,0 +1,38 @@
+package tello;
+
+import java.util.logging.ConsoleHandler;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+
+import javax.swing.SwingUtilities;
+
+// Main class contains the method main(), which is what Java JRE 
+// calls to begin execution when a Java program is run.
+public class Main 
+{
+	// Get references to Java's built-in logging classes.
+	private static final Logger 		logger = Logger.getGlobal();
+	private static final ConsoleHandler handler = new ConsoleHandler();
+
+	// Main always called to start a Java program.
+	public static void main(String[] args) throws Exception 
+	{
+		// Configure global logger for console logging.
+		logger.setLevel(Level.INFO);
+
+		SwingUtilities.invokeLater(() -> {
+			UI ui = new UI();
+			ui.start();
+		});
+
+		Thread.sleep(1000);
+
+		try {
+			SentryModeManager sentryManager = new SentryModeManager();
+			sentryManager.startSentryMode();
+		} catch (Exception e) {
+			logger.severe("Error starting sentry mode: " + e.getMessage());
+			e.printStackTrace();
+		}
+	}
+}
